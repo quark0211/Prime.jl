@@ -12,7 +12,7 @@ The package provides a concise public interface with two main entry-point functi
 - **`prime_infer_to_csv`**: performs **Bayesian inference** of **gene- and cluster-specific model parameters**, and **exports the inferred parameters to CSV** for downstream analysis and quality control.
 
 A complete, runnable usage example is provided here:  
-https://github.com/Li-shiyue/Prime.jl/blob/main/examples/quickstart.jl
+https://github.com/quark0211/Prime-analysis
 
 ## 1) Install Julia
 
