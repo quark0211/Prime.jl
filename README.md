@@ -39,5 +39,5 @@ Start Julia and run:
 
 ```julia
 using Pkg
-Pkg.develop(PackageSpec(url="https://github.com/Li-shiyue/Prime.jl.git"))
+Pkg.develop(PackageSpec(url="https://github.com/quark0211/Prime.jl.git"))
 using Prime
